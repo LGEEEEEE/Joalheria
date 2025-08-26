@@ -1,0 +1,5 @@
+# Ignora a pasta de dependências do Node
+/node_modules
+
+# Ignora as variáveis de ambiente com informações sensíveis
+.env
